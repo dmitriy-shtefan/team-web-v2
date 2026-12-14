@@ -1,4 +1,11 @@
 # team-web-v2
 
-Test 2
-Test line
+Thus is the Team Web demo Project
+
+Team A:
+- Nikita
+- Matviy
+
+Team B:
+- Mykhailo
+
