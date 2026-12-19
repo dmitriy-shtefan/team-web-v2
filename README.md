@@ -61,13 +61,3 @@ frontend. Keep migrations committed as models change.
 ```bash
 python manage.py test
 ```
-
-## Team
-
-Team A:
-- Nikita
-- Matviy
-
-Team B:
-- Mykhailo
-
